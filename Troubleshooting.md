@@ -1,2 +1,2 @@
 # Troubleshooting  
-* **Gradle can't find the dependency 'com.android.support.constraint:constraint-layout:1.0.0-alpha4'.** Download the latest Android Studio. At the time of this writing you need to have the latest in dev/canary channel. 
+* **Gradle can't find the dependency 'com.android.support.constraint:constraint-layout:1.0.0-alpha4'.** Download the latest Android Studio & make sure to activate it in the SDK manager. At the time of this writing you need to have the latest in dev/canary channel.
