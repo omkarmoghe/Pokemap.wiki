@@ -1,4 +1,10 @@
-# Pokemap [![Build Status](https://travis-ci.org/omkarmoghe/Pokemap.svg?branch=master)](https://travis-ci.org/omkarmoghe/Pokemap)
+# Pokemap
+
+|branch|status|
+|---|---|
+|master|[![Build Status](https://travis-ci.org/omkarmoghe/Pokemap.svg?branch=master)](https://travis-ci.org/omkarmoghe/Pokemap)|
+|dev|[![Build Status](https://travis-ci.org/omkarmoghe/Pokemap.svg?branch=dev)](https://travis-ci.org/omkarmoghe/Pokemap)|
+
 A native Android client built with https://github.com/AHAAAAAAA/PokemonGo-Map
 
 #[Official Website] (https://jz6.github.io/PoGoMap/#)
