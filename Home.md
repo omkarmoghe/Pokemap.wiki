@@ -1,8 +1,8 @@
 # Pokemap [![Build Status](https://travis-ci.org/omkarmoghe/Pokemap.svg?branch=master)](https://travis-ci.org/omkarmoghe/Pokemap)
 A native Android client built with https://github.com/AHAAAAAAA/PokemonGo-Map
 
-#[Offical Website] (https://jz6.github.io/PoGoMap/#)
-Live visualization of all pokemon (with option to show gyms and pokestops) in your area. This is a proof of concept that we can load all nearby pokemon given a location. Currently runs on a Flask server displaying a Google Map with markers on it.
+#[Official Website] (https://jz6.github.io/PoGoMap/#)
+Live visualization of all Pokémon (with option to show gyms and Pokéstops) in your area. This is a proof of concept that we can load all nearby Pokémon given a location. Currently runs on a Flask server displaying a Google Map with markers on it.
 
 Using this software is against the ToS and can get you banned. Use at your own risk.
 
@@ -12,4 +12,4 @@ Building off [Mila432](https://github.com/Mila432/Pokemon_Go_API)'s PokemonGo AP
 ## Wiki Contributors
 - @omkarmoghe
 - @comann
-
+- @georgenetu
