@@ -7,7 +7,7 @@
 
 A native Android client built with https://github.com/AHAAAAAAA/PokemonGo-Map
 
-#[Official Website] (https://jz6.github.io/PoGoMap/#)
+#[Official Website] (http://pokemapgo.xyz#)
 Live visualization of all Pokémon (with option to show gyms and Pokéstops) in your area. This is a proof of concept that we can load all nearby Pokémon given a location. Currently runs on a Flask server displaying a Google Map with markers on it.
 
 Using this software is against the ToS and can get you banned. Use at your own risk.
